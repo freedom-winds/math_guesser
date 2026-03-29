@@ -1,0 +1,27 @@
+﻿  interface.cpp
+E:\Programming\ETC\Inverse symbolic calculator\MolMolAlpha\tokenizer.h(25,4): error C2014: preprocessor command must start as first nonwhite space
+  (compiling source file 'interface.cpp')
+  
+  kernel.cpp
+E:\Programming\ETC\Inverse symbolic calculator\MolMolAlpha\types.h(21,20): error C2761: '()': redeclaration of member is not allowed
+  (compiling source file 'kernel.cpp')
+  
+E:\Programming\ETC\Inverse symbolic calculator\MolMolAlpha\types.h(22,20): error C2761: '()': redeclaration of member is not allowed
+  (compiling source file 'kernel.cpp')
+  
+  MolMolAlpha.cpp
+E:\Programming\ETC\Inverse symbolic calculator\MolMolAlpha\tokenizer.h(25,4): error C2014: preprocessor command must start as first nonwhite space
+  (compiling source file 'MolMolAlpha.cpp')
+  
+  tokenizer.cpp
+E:\Programming\ETC\Inverse symbolic calculator\MolMolAlpha\tokenizer.h(25,4): error C2014: preprocessor command must start as first nonwhite space
+  (compiling source file 'tokenizer.cpp')
+  
+  types.cpp
+E:\Programming\ETC\Inverse symbolic calculator\MolMolAlpha\types.h(21,20): error C2761: '()': redeclaration of member is not allowed
+  (compiling source file 'types.cpp')
+  
+E:\Programming\ETC\Inverse symbolic calculator\MolMolAlpha\types.h(22,20): error C2761: '()': redeclaration of member is not allowed
+  (compiling source file 'types.cpp')
+  
+  Generating Code...
